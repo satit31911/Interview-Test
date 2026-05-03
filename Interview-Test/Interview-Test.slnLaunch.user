@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Interview-Test.Api\\Interview-Test.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

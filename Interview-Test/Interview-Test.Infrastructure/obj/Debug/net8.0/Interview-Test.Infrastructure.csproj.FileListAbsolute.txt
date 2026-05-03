@@ -1,0 +1,15 @@
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.deps.json
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.runtimeconfig.json
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.dll
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.pdb
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfo.cs
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.sourcelink.json
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.dll
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\refint\Interview-Test.Infrastructure.dll
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.pdb
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.genruntimeconfig.cache
+C:\Users\st_lm\Desktop\test interview\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\ref\Interview-Test.Infrastructure.dll

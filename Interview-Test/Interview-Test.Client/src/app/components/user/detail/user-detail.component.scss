@@ -1,0 +1,36 @@
+.back-btn {
+  color: blue;
+  &:hover {
+    cursor: pointer;
+  }
+  &:active {
+    color: red;
+  }
+}
+
+.user-card {
+  background-color: #fcfcfc;
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  border-radius: 10px;
+  .user-detail {
+    display: flex;
+  }
+}
+
+.topic-text {
+  font-size: 18px;
+}
+
+.table {
+  border: 1px solid #dee2e6;
+  th, td {
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid #dee2e6;
+  }
+
+  thead th {
+    border-top: none !important;
+  }
+}

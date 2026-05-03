@@ -1,0 +1,41 @@
+﻿<div>
+  <h2>Users</h2>
+
+  <div style="margin-bottom: 5px;">
+    <input 
+      type="text" 
+      class="form-control" 
+      placeholder="Search by id, userId, username, name"
+      [(ngModel)]="searchText"
+    >
+  </div>
+
+  <div>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>UserId</th>
+          <th>Username</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>#Roles</th>
+          <th>#Permissions</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let user of filteredUsers()">
+          <td>{{ user.userId }}</td>
+          <td>{{ user.username }}</td>
+          <td>{{ user.firstName }} {{ user.lastName }}</td>
+          <td>{{ user.age || '-' }}</td>
+          <td>{{ user.rolesCount }}</td>
+          <td>{{ user.permissionsCount }}</td>
+          <td>
+            <a class="view-btn" (click)="viewDetail(user.userId)">View</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

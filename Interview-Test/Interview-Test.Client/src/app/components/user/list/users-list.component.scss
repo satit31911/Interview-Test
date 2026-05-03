@@ -1,0 +1,10 @@
+.view-btn {
+  color: blue;
+  text-decoration: underline;
+  &:hover {
+    cursor: pointer;
+  }
+  &:active {
+    color: red;
+  }
+}

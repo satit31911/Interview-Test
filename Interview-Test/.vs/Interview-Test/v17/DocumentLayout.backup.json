@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|solutionrelative:interview-test.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|solutionrelative:interview-test.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|solutionrelative:interview-test.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.gatewayapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|solutionrelative:interview-test.gatewayapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.gatewayapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|solutionrelative:interview-test.gatewayapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.gatewayapi\\configurationocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|solutionrelative:interview-test.gatewayapi\\configurationocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.gatewayapi\\interview-test.gatewayapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{04816EC2-C990-4828-8B1C-6C176EB48B7D}|Interview-Test.GatewayApi\\Interview-Test.GatewayApi.csproj|solutionrelative:interview-test.gatewayapi\\interview-test.gatewayapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|c:\\users\\st_lm\\desktop\\test interview\\interview-test\\interview-test\\interview-test.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C922937E-938E-48B4-A7C7-C5E38B4044BE}|Interview-Test.Api\\Interview-Test.Api.csproj|solutionrelative:interview-test.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Interview-Test.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Interview-Test.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T11:33:46.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Interview-Test.GatewayApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Interview-Test.GatewayApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-02T10:40:41.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Interview-Test.GatewayApi.http",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Interview-Test.GatewayApi.http",
+              "RelativeDocumentMoniker": "Interview-Test.GatewayApi\\Interview-Test.GatewayApi.http",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Interview-Test.GatewayApi.http",
+              "RelativeToolTip": "Interview-Test.GatewayApi\\Interview-Test.GatewayApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-02T10:02:57.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Program.cs",
+              "RelativeDocumentMoniker": "Interview-Test.GatewayApi\\Program.cs",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\Program.cs",
+              "RelativeToolTip": "Interview-Test.GatewayApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:59:35.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "configurationOcelot.json",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\configurationOcelot.json",
+              "RelativeDocumentMoniker": "Interview-Test.GatewayApi\\configurationOcelot.json",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.GatewayApi\\configurationOcelot.json",
+              "RelativeToolTip": "Interview-Test.GatewayApi\\configurationOcelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-02T09:51:44.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Interview-Test.Api\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Interview-Test.Api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T10:26:00.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Interview-Test.Api\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Interview-Test.Api\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAwwHQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T10:11:00.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Interview-Test.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\st_lm\\Desktop\\test interview\\Interview-Test\\Interview-Test\\Interview-Test.Api\\appsettings.json",
+              "RelativeToolTip": "Interview-Test.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T08:22:57.023Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
